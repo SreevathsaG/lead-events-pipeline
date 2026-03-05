@@ -1,0 +1,13 @@
+-- ============================================
+-- File: sql/postgres/01_create_database.sql
+-- Purpose: Database creation (Azure UI)
+-- ============================================
+-- Azure Database for PostgreSQL (Flexible Server):
+-- The database 'LeadManagement' was created using the Azure Portal UI.
+-- This project assumes the database already exists.
+--
+-- If you want to create it via SQL and you have permissions, you can run:
+--   CREATE DATABASE "LeadManagement";
+--
+-- Otherwise, create it in Azure Portal:
+--   PostgreSQL Flexible Server -> Databases -> + Add
